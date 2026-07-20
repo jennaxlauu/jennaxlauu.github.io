@@ -1,0 +1,37 @@
+---
+title: "Jenna Lau"
+image: images/Texas-Official-Logo.jpg
+toc: false
+about: 
+  template: trestles
+  links: 
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/jenna-lau-
+    - icon: github
+      text: Github
+      href: https://github.com/jennaxlauu
+    - icon: envelope
+      text: Email
+      href: jennaaa.wl@utexas.edu
+---
+
+::: {#intro-heading}
+Hi, thanks so much for visiting my website!
+
+## Education
+
+University of Texas at Austin | Austin, TX | BS in Economics | 2024-2028 (expected)
+
+## Experience
+
+Summer Sports Analytics Undergraduate Researcher at **Carnegie Mellon University** ([CMSA Camp](https://www.cmu.edu/dietrich/statistics-datascience/engagement/summer/cmsa-camp.html))
+
+Customer Data & Business Intelligence Intern at **Made Hoops**
+
+Director of Philanthropy at **Business of Sports Student Organization**
+:::
+
+### About Me
+
+blah
